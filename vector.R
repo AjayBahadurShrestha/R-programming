@@ -40,4 +40,4 @@ mean(vec4)
 median(vec4)
 sd(vec4)
 var(vec4)
-is.vector(vec4)
+is.vector(vec4),
