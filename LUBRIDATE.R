@@ -41,3 +41,4 @@ filter(employee, Joining_Date > as.Date("2020-06-15"))
 format(employee$Joining_Date, "%d-%m-%y")
 
 format(employee$Joining_Date, "%d/%m/%y")
+today()
