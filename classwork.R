@@ -24,3 +24,12 @@ str_detect(email, "gmail")
 # regexpr() and str_locate() - finds start and end position of a match
 regexpr("gmail", email)
 str_locate(email, "gmail")
+
+# gregexpr() and str_locate_all()
+gregexpr("a", "banana")
+str_locate_all("banana", "a")
+
+# regmatches() and str_extract()
+match <- regexpr("[0-9]+", phone)
+regmatches(phone, match)
+str_extract(phone, "[0-9]+")
