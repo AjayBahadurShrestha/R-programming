@@ -1,0 +1,5 @@
+amountSold <- c("$100","$200","$300")
+class(amountSold)
+descriptive <- gsub("[$]","",amountSold)
+median(as.numeric(descriptive))
+class(descriptive)
