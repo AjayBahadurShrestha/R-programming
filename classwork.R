@@ -33,3 +33,7 @@ str_locate_all("banana", "a")
 match <- regexpr("[0-9]+", phone)
 regmatches(phone, match)
 str_extract(phone, "[0-9]+")
+
+name <- " Hello  World "
+str_squish(name)
+str_trim(name)
