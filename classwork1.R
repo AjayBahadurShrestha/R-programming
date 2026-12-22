@@ -5,6 +5,7 @@ df <- data.frame(
   Marks = c(100, 50, 100),
   age = c(18, 20, 45)
 )
+df
 
 # Scatter Plot
 ggplot(df, aes(x = dept, y = age)) +
@@ -43,5 +44,7 @@ ggplot(df, aes(x = Marks)) +
     y = "Density"
   ) +
   theme_minimal()
+
+search()
 
 
