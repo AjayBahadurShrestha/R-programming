@@ -45,6 +45,6 @@ ggplot(mtcars, aes(x= factor(vs)))+
 
 
 ggplot(mtcars, aes(x = mpg, y = factor(cyl) ))+
-  geom_boxplot(colour = "grey")+
+  geom_boxplot(colour = "green")+
   coord_flip()
   
